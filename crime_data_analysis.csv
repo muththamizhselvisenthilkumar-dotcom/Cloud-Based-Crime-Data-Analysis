@@ -1,0 +1,11 @@
+id,created_at,crime_type,location,crime_date,severity,status
+1,2026-08-08T16:04:47.624021+00:00,Theft,Chennai,2026-10-01,Medium,Solved
+2,2026-08-08T16:08:15.00797+00:00,Robbery,Avadi,2026-01-15,High,Pending
+3,2026-08-08T16:10:57.328987+00:00,Cyber Crime,Chennai,2026-02-05,High,Solved
+4,2026-08-08T16:13:01.703548+00:00,Murder,Tambaram,2026-02-20,High,Pending
+5,2026-08-08T16:15:08.775295+00:00,Theft,Avadi,2026-03-10,Low,Solved
+6,2026-08-08T16:32:15.036613+00:00,Fraud,Chennai,2026-03-18,Medium,Pending
+7,2026-08-08T16:34:36.616162+00:00,Assault,Ambattur,2026-04-05,Medium,Solved
+8,2026-08-08T16:36:23.007504+00:00,Cyber Crime,Tambaram,2026-04-22,High,Pending
+9,2026-08-08T16:38:20.312907+00:00,Theft,Chennai,2026-05-12,Low,Solved
+10,2026-08-08T16:40:27.639772+00:00,Robbery,Ambattur,2026-05-25,High,Solved
